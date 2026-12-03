@@ -8,4 +8,4 @@
 #   - texto: lo que dice el cartel.
 
 link: https://www.tikzet.com/events/magnetismo-set-360
-texto: SXTP 360 en SALAS EQUIS. ÚLTIMO MAGENTISMO del AÑO 
+texto: SXTP 360 en SALAS EQUIS. ÚLTIMO MANGETISMO del AÑO 
